@@ -1,0 +1,89 @@
+T1  CPU addr=0x1100  WRITE
+    COMPARE: MISS, victim invalid/clean -> refill only
+    cycles CS->RDY = 99 (1980 ns)   SRAM dout = 0xAA
+T2  CPU addr=0x1102  WRITE
+    COMPARE: HIT
+    cycles CS->RDY = 3 (60 ns)   SRAM dout = 0xBB
+T3  CPU addr=0x1100  READ 
+    COMPARE: HIT
+    cycles CS->RDY = 4 (80 ns)   SRAM dout = 0xAA
+T4  CPU addr=0x1102  READ 
+    COMPARE: HIT
+    cycles CS->RDY = 4 (80 ns)   SRAM dout = 0xBB
+T5  CPU addr=0x3346  READ 
+    COMPARE: MISS, victim invalid/clean -> refill only
+    cycles CS->RDY = 100 (2000 ns)   SRAM dout = 0x00
+T6  CPU addr=0x4444  READ 
+    COMPARE: MISS, victim invalid/clean -> refill only
+    cycles CS->RDY = 100 (2000 ns)   SRAM dout = 0x00
+T7  CPU addr=0x5504  WRITE
+    COMPARE: MISS, victim valid+dirty -> write-back + refill
+    main-memory WRITE  addr=0x1100  data=0xAA
+    main-memory WRITE  addr=0x1101  data=0x00
+    main-memory WRITE  addr=0x1102  data=0xBB
+    main-memory WRITE  addr=0x1103  data=0x00
+    main-memory WRITE  addr=0x1104  data=0x00
+    main-memory WRITE  addr=0x1105  data=0x00
+    main-memory WRITE  addr=0x1106  data=0x00
+    main-memory WRITE  addr=0x1107  data=0x00
+    main-memory WRITE  addr=0x1108  data=0x00
+    main-memory WRITE  addr=0x1109  data=0x00
+    main-memory WRITE  addr=0x110A  data=0x00
+    main-memory WRITE  addr=0x110B  data=0x00
+    main-memory WRITE  addr=0x110C  data=0x00
+    main-memory WRITE  addr=0x110D  data=0x00
+    main-memory WRITE  addr=0x110E  data=0x00
+    main-memory WRITE  addr=0x110F  data=0x00
+    main-memory WRITE  addr=0x1110  data=0x00
+    main-memory WRITE  addr=0x1111  data=0x00
+    main-memory WRITE  addr=0x1112  data=0x00
+    main-memory WRITE  addr=0x1113  data=0x00
+    main-memory WRITE  addr=0x1114  data=0x00
+    main-memory WRITE  addr=0x1115  data=0x00
+    main-memory WRITE  addr=0x1116  data=0x00
+    main-memory WRITE  addr=0x1117  data=0x00
+    main-memory WRITE  addr=0x1118  data=0x00
+    main-memory WRITE  addr=0x1119  data=0x00
+    main-memory WRITE  addr=0x111A  data=0x00
+    main-memory WRITE  addr=0x111B  data=0x00
+    main-memory WRITE  addr=0x111C  data=0x00
+    main-memory WRITE  addr=0x111D  data=0x00
+    main-memory WRITE  addr=0x111E  data=0x00
+    main-memory WRITE  addr=0x111F  data=0x00
+    cycles CS->RDY = 227 (4540 ns)   SRAM dout = 0xCC
+T8  CPU addr=0x6606  READ 
+    COMPARE: MISS, victim valid+dirty -> write-back + refill
+    main-memory WRITE  addr=0x5500  data=0x00
+    main-memory WRITE  addr=0x5501  data=0x00
+    main-memory WRITE  addr=0x5502  data=0x00
+    main-memory WRITE  addr=0x5503  data=0x00
+    main-memory WRITE  addr=0x5504  data=0xCC
+    main-memory WRITE  addr=0x5505  data=0x00
+    main-memory WRITE  addr=0x5506  data=0x00
+    main-memory WRITE  addr=0x5507  data=0x00
+    main-memory WRITE  addr=0x5508  data=0x00
+    main-memory WRITE  addr=0x5509  data=0x00
+    main-memory WRITE  addr=0x550A  data=0x00
+    main-memory WRITE  addr=0x550B  data=0x00
+    main-memory WRITE  addr=0x550C  data=0x00
+    main-memory WRITE  addr=0x550D  data=0x00
+    main-memory WRITE  addr=0x550E  data=0x00
+    main-memory WRITE  addr=0x550F  data=0x00
+    main-memory WRITE  addr=0x5510  data=0x00
+    main-memory WRITE  addr=0x5511  data=0x00
+    main-memory WRITE  addr=0x5512  data=0x00
+    main-memory WRITE  addr=0x5513  data=0x00
+    main-memory WRITE  addr=0x5514  data=0x00
+    main-memory WRITE  addr=0x5515  data=0x00
+    main-memory WRITE  addr=0x5516  data=0x00
+    main-memory WRITE  addr=0x5517  data=0x00
+    main-memory WRITE  addr=0x5518  data=0x00
+    main-memory WRITE  addr=0x5519  data=0x00
+    main-memory WRITE  addr=0x551A  data=0x00
+    main-memory WRITE  addr=0x551B  data=0x00
+    main-memory WRITE  addr=0x551C  data=0x00
+    main-memory WRITE  addr=0x551D  data=0x00
+    main-memory WRITE  addr=0x551E  data=0x00
+    main-memory WRITE  addr=0x551F  data=0x00
+    cycles CS->RDY = 228 (4560 ns)   SRAM dout = 0x00
+SIMULATION DONE, errors = 0
